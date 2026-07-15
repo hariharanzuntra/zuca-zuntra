@@ -8,6 +8,7 @@ import hero from '../assets/hero.png';
 import unionBg from '../assets/Union.png';
 import group44 from '../assets/Group 44.png';
 import appDownloadBanner from '../assets/app-download-banner.png';
+import containerPortrait1 from '../assets/Container-portrait 1.png';
 
 export default function Home({ onGetStarted }) {
   const [activeStep, setActiveStep] = useState(1);
@@ -259,7 +260,7 @@ export default function Home({ onGetStarted }) {
                   />
                   {/* Girl cutout image (portrait 1) */}
                   <img
-                    src="../../src/assets/Container-portrait 1.png"
+                    src={containerPortrait1}
                     className="w-[378px] h-auto object-contain z-10 bottom-0 relative"
                     alt="Woman booking service" />
                 </div>
@@ -279,7 +280,7 @@ export default function Home({ onGetStarted }) {
                   />
                   {/* Girl cutout image (portrait 2) */}
                   <img
-                    src="../../src/assets/Container-portrait 1.png"
+                    src={containerPortrait1}
                     className="w-[378px] h-auto object-contain z-10 bottom-0 relative"
                     alt="Woman booking service"
                   />
@@ -324,7 +325,7 @@ export default function Home({ onGetStarted }) {
                     className="pointer-events-none absolute -z-10 w-[360px] h-auto opacity-100 top-[10%] left-[0%]"
                   />
                   <img
-                    src="../../src/assets/Container-portrait 1.png"
+                    src={containerPortrait1}
                     className="w-[378px] h-auto object-contain z-10 bottom-0 relative"
                     alt="Woman booking service"
                   />
